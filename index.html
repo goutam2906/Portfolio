@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Rahul | Portfolio</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #ffffff;
+            color: #222;
+        }
+
+        /* Navigation */
+
+        header {
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+            padding: 20px 10%;
+            border-bottom: 1px solid #eee;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #333;
+            margin-left: 20px;
+            font-size: 15px;
+        }
+
+        nav a:hover {
+            color: #16a085;
+        }
+
+        /* Home */
+
+        .home {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 100px 10%;
+            background: #f4faf8;
+        }
+
+        .home-text {
+            max-width: 550px;
+        }
+
+        .home-text h3 {
+            color: #16a085;
+            font-size: 20px;
+            margin-bottom: 15px;
+        }
+
+        .home-text h1 {
+            font-size: 50px;
+            margin-bottom: 15px;
+        }
+
+        .home-text p {
+            color: #666;
+            line-height: 1.8;
+            font-size: 17px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 13px 25px;
+            background: #16a085;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .btn:hover {
+            background: #117a65;
+        }
+
+        .home img {
+            width: 230px;
+            height: 230px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid #16a085;
+        }
+
+        /* Common Section */
+
+        section {
+            padding: 70px 10%;
+        }
+
+        .title {
+            font-size: 32px;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .title span {
+            color: #16a085;
+        }
+
+        /* About */
+
+        .about {
+            text-align: center;
+        }
+
+        .about p {
+            max-width: 800px;
+            margin: auto;
+            color: #666;
+            line-height: 1.9;
+            font-size: 17px;
+        }
+
+        /* Skills */
+
+        .skills {
+            background: #f4faf8;
+        }
+
+        .skill-list {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .skill-list span {
+            background: white;
+            padding: 15px 30px;
+            border: 1px solid #16a085;
+            border-radius: 5px;
+            color: #16a085;
+            font-weight: bold;
+        }
+
+        /* Projects */
+
+        .project-list {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        .project {
+            width: 280px;
+            padding: 25px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+        }
+
+        .project h3 {
+            color: #16a085;
+            margin-bottom: 15px;
+        }
+
+        .project p {
+            color: #666;
+            line-height: 1.7;
+        }
+
+        /* Education */
+
+        .education {
+            background: #f4faf8;
+            text-align: center;
+        }
+
+        .education p {
+            margin: 12px;
+            color: #555;
+            font-size: 17px;
+        }
+
+        /* Contact */
+
+        .contact {
+            text-align: center;
+        }
+
+        .contact p {
+            margin: 15px;
+            color: #555;
+        }
+
+        .contact a {
+            color: #16a085;
+            text-decoration: none;
+        }
+
+        /* Mobile Design */
+
+        @media (max-width: 700px) {
+
+            header {
+                justify-content: center;
+                padding: 20px 5%;
+            }
+
+            nav {
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 12px;
+            }
+
+            nav a {
+                margin: 0;
+            }
+
+            .home {
+                flex-direction: column-reverse;
+                text-align: center;
+                gap: 35px;
+                padding: 60px 7%;
+            }
+
+            .home-text h1 {
+                font-size: 35px;
+            }
+
+            .home img {
+                width: 180px;
+                height: 180px;
+            }
+
+            section {
+                padding: 50px 7%;
+            }
+
+            .project {
+                width: 100%;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+
+    <header>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#education">Education</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+    </header>
+
+    <!-- Home Section -->
+
+    <section class="home" id="home">
+
+        <div class="home-text">
+
+            <h3>Hello, I am</h3>
+
+            <h1>Goutam Binjway</h1>
+
+            <p>
+                Computer Science Engineering Student
+                <br>
+                I am interested in programming, web development
+                and creating useful digital projects.
+            </p>
+
+            <a href="#contact" class="btn">Contact Me</a>
+
+        </div>
+
+        <img src="img.jpeg" alt="My Profile Photo">
+
+    </section>
+
+    <!-- About Section -->
+
+    <section class="about" id="about">
+
+        <h2 class="title">About <span>Me</span></h2>
+
+        <p>
+            My name is Goutam Binjway. I am pursuing
+            Computer Science Engineering at Sagar Institute
+            of Science and Technology. I enjoy learning
+            new technologies and improving my programming
+            skills. My goal is to become a Software Engineer
+            and develop useful applications.
+        </p>
+
+    </section>
+
+    <!-- Skills Section -->
+
+    <section class="skills" id="skills">
+
+        <h2 class="title">My <span>Skills</span></h2>
+
+        <div class="skill-list">
+
+            <span>C Language</span>
+            <span>C++</span>
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>Python</span>
+
+        </div>
+
+    </section>
+
+    <!-- Projects Section -->
+
+    <section class="projects" id="projects">
+
+        <h2 class="title">My <span>Projects</span></h2>
+
+        <div class="project-list">
+
+            <div class="project">
+
+                <h3>RGPV Freshers Website</h3>
+
+                <p>
+                    A website that helps first-year students
+                    understand subjects and prepare for exams.
+                </p>
+
+            </div>
+
+            <div class="project">
+
+                <h3>Campus Problem Reporter</h3>
+
+                <p>
+                    A project for reporting college problems
+                    and tracking their status.
+                </p>
+
+            </div>
+
+            <div class="project">
+
+                <h3>Tourism Guide Website</h3>
+
+                <p>
+                    A website that helps visitors explore
+                    tourist places across India.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Education Section -->
+
+    <section class="education" id="education">
+
+        <h2 class="title">My <span>Education</span></h2>
+
+        <p>
+            <b>College:</b> Sagar Institute of Science and Technology
+        </p>
+
+        <p>
+            <b>Branch:</b> Computer Science and Information Technology
+        </p>
+
+        <p>
+            <b>Graduation Year:</b> 2028
+        </p>
+
+    </section>
+
+    <!-- Contact Section -->
+
+    <section class="contact" id="contact">
+
+        <h2 class="title">Contact <span>Me</span></h2>
+
+        <p>
+            Email:
+            <a href="mailto:yourmail@gmail.com">
+                goutambinjway@gmail.com
+            </a>
+        </p>
+
+        <p>
+            GitHub:
+            <a href="https://github.com/" target="_blank">
+                goutam2906
+            </a>
+        </p>
+
+        <p>
+            LinkedIn:
+            <a href="https://www.linkedin.com/" target="_blank">
+                https://www.linkedin.com/in/goutam-binjway-1ba33a3a0
+            </a>
+        </p>
+
+    </section>
+
+</body>
+</html>
